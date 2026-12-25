@@ -2,7 +2,7 @@
 
 HomePuck is a small round smart display for **Home Assistant**, with a 3D-printed battery case and a charging dock.
 
-🇫🇮 [Suomeksi](README.fi.md)
+🇫🇮 [Suomeksi](README.fi.md) · 🖨️ [HomePuck on MakerWorld](https://makerworld.com/en/models/3914911-homepuck-home-assistant-bambu-smart-display)
 
 Built for the **Waveshare ESP32-S3-Touch-AMOLED-1.75**. The software runs on ESPHome, so there is nothing to program: you only fill in the names of your own entities.
 
@@ -56,7 +56,7 @@ Two screws close the case, two tighten the plug clamp and four hold the bottom o
 
 | Folder | Contents |
 |---|---|
-| `stl/` | Printable parts, already in print orientation |
+| `stl/` | Printable parts, already in print orientation. A ready print profile is on [MakerWorld](https://makerworld.com/en/models/3914911-homepuck-home-assistant-bambu-smart-display) |
 | `esphome/` | Dashboard code, example settings and example secrets |
 | `docs/` | Assembly and software instructions |
 

@@ -2,7 +2,7 @@
 
 HomePuck on pieni pyöreä älykotinäyttö, jossa on 3D-tulostettu akkukotelo ja lataustelakka. Laite on **Waveshare ESP32-S3-Touch-AMOLED-1.75**.
 
-🇬🇧 [In English](README.md)
+🇬🇧 [In English](README.md) · 🖨️ [HomePuck MakerWorldissa](https://makerworld.com/en/models/3914911-homepuck-home-assistant-bambu-smart-display)
 
 ![Näyttö lataustelakassa](docs/images/photos/docked.jpg)
 
