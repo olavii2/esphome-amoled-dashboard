@@ -1,0 +1,50 @@
+# Your own settings. Copy this file into ESPHome Device Builder, for example
+# as amoled-display.yaml, and replace the entities with your own.
+
+packages:
+  # Downloads the dashboard code from GitHub when compiling.
+  dashboard:
+    url: https://github.com/olavii2/esphome-amoled-dashboard
+    ref: main
+    files: [esphome/amoled-dashboard.yaml]
+  # Or keep amoled-dashboard.yaml next to this file and use this line instead:
+  # dashboard: !include amoled-dashboard.yaml
+
+substitutions:
+  name: amoled-display
+  friendly_name: AMOLED display
+  timezone: Europe/London
+
+  outdoor_temperature: sensor.outdoor_temperature
+  indoor_temperature: sensor.indoor_temperature
+  price_sensor: sensor.electricity_price
+  # Swipe up on the home page. Leave out if not needed.
+  # calendars: calendar.family
+
+  # Bambu Lab integration: the part of the entity name before _print_status
+  printer: sensor.my_printer
+  hide_printer_page: "false"        # "true" if you have no printer
+  # Picture of the print: IP address of Home Assistant. Leave out if not needed.
+  # home_assistant_url: http://192.168.1.10:8123
+
+  light_entity: light.living_room
+  light_name: Living room
+  # The scenes in the same area as the light are found automatically.
+  # Your own list instead: remove the # and change the names.
+  # light_scenes: "scene.living_room_relax|Relax; scene.living_room_read|Read"
+
+api:
+  encryption:          # Home Assistant creates the key when you add the device
+
+ota:
+  - platform: esphome
+    password: !secret display_ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: AMOLED display
+    password: !secret display_ota_password
+
+captive_portal:
