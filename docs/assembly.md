@@ -15,6 +15,8 @@ All files are already turned the right way.
 | `dock_clamp_jaws.stl` | 1 (both jaws) | No |
 | `dock_plug_gauge.stl` | 1 (assembly tool, not part of the finished dock) | No |
 
+The lid and the base belong together: a key in the lid fits into a slot in the base. A lid with the key does not go on a base without the slot, see [Older prints](#older-prints).
+
 Recommended settings:
 
 | Setting | Value |
@@ -60,9 +62,11 @@ Lay the lid on a soft cloth, screen side down. Lower the display into it glass f
 
 <img src="images/assembly/case-2-base.png" alt="Base above the lid, posts on both sides of the USB-C port" width="560">
 
-Turn the base so that its two small posts go on either side of the USB-C port. Press evenly until the base clicks.
+Turn the base so that its two small posts go on either side of the USB-C port. The key inside the rim of the lid then meets the slot in the base, opposite the port. Press evenly until the base clicks.
 
-**Check:** the display does not rock, and the USB-C port is centered in its opening.
+<img src="images/assembly/case-2-key.png" alt="Key inside the rim of the lid and slot in the collar of the base, both opposite the USB-C side" width="640">
+
+**Check:** the display does not rock, the lid does not turn, and the USB-C port is centered in its opening.
 
 <img src="images/photos/case-front.jpg" alt="Photo: lid and base together, USB-C port in its opening" width="560">
 
@@ -155,7 +159,7 @@ Lower the display into the dock, USB-C port down and screen to the front. It sho
 
 | Problem | What to do |
 |---|---|
-| The base does not click onto the lid | Turn it so that the posts are beside the USB-C port, and remove leftover support material |
+| The base does not click onto the lid | Turn it so that the posts are beside the USB-C port and the key is at the slot, and remove leftover support material. A base printed before this change has no slot, see [Older prints](#older-prints) |
 | The metal tip does not go through the gauge | Clean the slot with a knife. The gauge must sit flat on the frame |
 | The display does not go all the way down | The plug sticks out too far. Take the clamp out and repeat steps 6 and 7 |
 | The display goes down but gets no power | The plug sits too low or has slipped. Repeat steps 6 and 7, and try the cable directly in the display |
@@ -163,3 +167,11 @@ Lower the display into the dock, USB-C port down and screen to the front. It sho
 | The bottom plate does not close | The rigid part of the plug is too long, or the cable is not in its channel |
 
 The side screws cannot be reached while the clamp is in the dock. Remove the bottom plate and take the clamp out to adjust it.
+
+## Older prints
+
+In the first version the lid could turn on the base and cover the USB-C port. To fix a case you have already printed, print the new lid and base. The battery cover and the dock stay the same.
+
+<img src="images/update-key-and-slot.png" alt="New lid with a key and new base with a slot, both marked in orange" width="410"> <img src="images/update-key-fit.png" alt="The key of the lid drops into the slot of the base, with a cut through the closed joint" width="410">
+
+You can also keep the old base: print only the new lid and file a slot into the round collar of the base, opposite the two posts. The slot is 4.4 mm wide, 1.1 mm deep and as high as the collar. Take the battery and the display out first, and remove all plastic dust before you put them back. An old lid fits the new base, but it can still turn.
