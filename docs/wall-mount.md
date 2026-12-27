@@ -32,18 +32,30 @@ The wings of the lock go between the slat and the felt. If the felt is glued all
 
 ## Print
 
-All files are already turned the right way, and none of them needs supports.
+All files are already turned the right way. The same settings work for every part:
 
-| File | Walls | Infill | PETG |
-|---|---|---|---|
-| `wall_lock.stl` | 6 | 40 % | 9 g |
-| `wall_holder_0deg.stl` | 3 | 20 % | 25 g |
-| `wall_holder_5deg.stl` | 3 | 20 % | 29 g |
-| `wall_holder_10deg.stl` | 3 | 20 % | 33 g |
-| `wall_holder_15deg.stl` | 3 | 20 % | 37 g |
-| `wall_dock_shelf.stl` | 4 | 25 % | 38 g |
+| Setting | Value |
+|---|---|
+| Printer and nozzle | Bambu Lab H2C, 0.4 mm |
+| Material | PLA Matte. PETG should work too |
+| Layer height | 0.2 mm |
+| Walls | 3, Arachne |
+| Top and bottom layers | 5 and 3 |
+| Infill | 15 %, gyroid |
+| Supports | None |
+| Brim | Auto, 5 mm. The lock stands on a narrow edge, so check that it gets a brim |
+| Plate | Textured PEI. Print each holder together with its lock |
 
-Use PETG, or PLA in a room that stays cool. **Add a 5 mm brim to the lock**, because it stands on a narrow edge.
+| File | Material, about |
+|---|---|
+| `wall_lock.stl` | 6 g |
+| `wall_holder_0deg.stl` | 24 g |
+| `wall_holder_5deg.stl` | 27 g |
+| `wall_holder_10deg.stl` | 30 g |
+| `wall_holder_15deg.stl` | 33 g |
+| `wall_dock_shelf.stl` | 33 g |
+
+Use PETG if the wall gets warm, for example in direct sun.
 
 ## Step 1. Lock
 
