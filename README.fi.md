@@ -20,6 +20,14 @@ HomePuck on pieni pyöreä älykotinäyttö, jossa on 3D-tulostettu akkukotelo j
 
 Hinta-, kalenteri-, tulostin- ja valosivun voi piilottaa.
 
+## Seinäkiinnike (valinnainen)
+
+Kaksi tulostettavaa osaa kiinnittää näytön **akustiikkapaneeliin**, jonka säleiden väli on 13 mm. Ruuveja tai liimaa ei tarvita. Pidikkeestä on neljä kulmaa, 0°, 5°, 10° ja 15°, ja lataustelakalle on oma hylly.
+
+![Pidikkeet neljässä kulmassa ja telakkahylly akustiikkapaneelissa](docs/images/wall/wall-options.png)
+
+Tiedostot, tulostusasetukset ja kokoaminen: [seinäkiinnikkeen ohje](docs/wall-mount.md) (englanniksi).
+
 ## Tarvikkeet
 
 - Waveshare ESP32-S3-Touch-AMOLED-1.75 ilman alkuperäistä koteloa
@@ -32,7 +40,7 @@ Hinta-, kalenteri-, tulostin- ja valosivun voi piilottaa.
 
 ## Ohjeet
 
-Tarkat ohjeet ovat englanniksi: ensin [ohjelman asennus](docs/software.md), sitten [tulostus ja kokoaminen](docs/assembly.md).
+Tarkat ohjeet ovat englanniksi: ensin [ohjelman asennus](docs/software.md), sitten [tulostus ja kokoaminen](docs/assembly.md). Seinäkiinnikkeelle on [oma ohje](docs/wall-mount.md).
 
 Näytön tekstit ovat oletuksena englanniksi. Suomennos tehdään lisäämällä oman asetustiedoston `substitutions`-kohtaan esimerkiksi:
 

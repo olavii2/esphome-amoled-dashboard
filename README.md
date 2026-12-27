@@ -33,6 +33,14 @@ The screen dims by itself, dims more at night, and the home page moves a few pix
 | ![Case from the front with the USB-C port](docs/images/photos/case-front.jpg) | ![Case from behind with the battery cover](docs/images/photos/case-back.jpg) |
 | ![Dock from the front with the USB-C plug](docs/images/photos/dock-front.jpg) | ![Dock from behind with the cable](docs/images/photos/dock-back.jpg) |
 
+## Wall mount (optional)
+
+Two printed parts hang the display on an **acoustic slat panel** with 13 mm gaps, without screws or glue. The holder comes in four angles, 0°, 5°, 10° and 15°, and there is a shelf for the charging dock.
+
+![Holders at four angles and the dock shelf on a slat panel](docs/images/wall/wall-options.png)
+
+See [Wall mount](docs/wall-mount.md) for the files, print settings and assembly.
+
 ## Parts list
 
 | Part | Quantity |
@@ -51,6 +59,7 @@ Two screws close the case, two tighten the plug clamp and four hold the bottom o
 
 1. [Install the software](docs/software.md), while the BOOT button is still within reach
 2. [Print and assemble the case and dock](docs/assembly.md)
+3. Optional: [hang it on an acoustic slat panel](docs/wall-mount.md)
 
 ## Files
 
@@ -58,7 +67,7 @@ Two screws close the case, two tighten the plug clamp and four hold the bottom o
 |---|---|
 | `stl/` | Printable parts, already in print orientation. A ready print profile is on [MakerWorld](https://makerworld.com/en/models/3914911-homepuck-home-assistant-bambu-smart-display) |
 | `esphome/` | Dashboard code, example settings and example secrets |
-| `docs/` | Assembly and software instructions |
+| `docs/` | Assembly, wall mount and software instructions |
 
 ## License
 
