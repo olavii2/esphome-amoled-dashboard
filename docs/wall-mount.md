@@ -5,7 +5,7 @@ An optional add-on that hangs HomePuck on an acoustic slat panel without screws 
 | | |
 |---|---|
 | ![HomePuck in its dock on the dock shelf](images/photos/wall-dock.jpg) | ![HomePuck in the 0 degree holder](images/photos/wall-display.jpg) |
-| ![Empty dock shelf on the panel](images/photos/wall-shelf.jpg) | ![Empty 0 degree holder on the panel](images/photos/wall-holder.jpg) |
+| ![HomePuck in the 15 degree holder](images/photos/wall-15deg.jpg) | ![Empty dock shelf on the panel](images/photos/wall-shelf.jpg) |
 
 ![Holders at 0, 5, 10 and 15 degrees and the dock shelf on a slat panel](images/wall/wall-options.png)
 
@@ -22,7 +22,7 @@ Print **one lock and one holder or shelf**. The lock is the same for all of them
 | `wall_holder_15deg.stl` | The display is low on the wall | 51 mm |
 | `wall_dock_shelf.stl` | You want the charging dock on the wall | 60 mm |
 
-> **Test status:** the lock, the 0° holder and the dock shelf are printed and in use. The 5°, 10° and 15° holders use the same lock and the same fit, but they have only been checked in the 3D model so far.
+> **Test status:** the lock, the 0° and 15° holders and the dock shelf are printed and work as intended. The 5° and 10° holders use the same lock and the same fit, but they have only been checked in the 3D model.
 
 The tilted holders turn the screen up towards you. In every holder the screen and the USB-C port stay free, so you can also charge the display on the wall with a cable.
 
@@ -77,7 +77,7 @@ Do not force it. If it does not turn, the wings are caught in the felt.
 
 ## Step 2. Holder
 
-<img src="images/wall/wall-2-holder.png" alt="Holder above the lock, sliding down" width="560">
+<img src="images/wall/wall-2-holder.png" alt="Holder above the lock, sliding down" width="450"> <img src="images/photos/wall-holder.jpg" alt="Empty 0 degree holder on the panel" width="370">
 
 Slide the holder or the shelf down over the lock until it stops. The ridge on its back goes into the same gap and keeps it straight.
 

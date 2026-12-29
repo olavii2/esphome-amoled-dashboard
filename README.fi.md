@@ -26,11 +26,11 @@ Kaksi tulostettavaa osaa kiinnittää näytön **akustiikkapaneeliin**, jonka s�
 
 ![Pidikkeet neljässä kulmassa ja telakkahylly akustiikkapaneelissa](docs/images/wall/wall-options.png)
 
-0° pidike ja telakkahylly on tulostettu ja käytössä. Kallistetut pidikkeet on toistaiseksi tarkistettu vain 3D-mallissa.
+0° ja 15° pidikkeet ja telakkahylly on tulostettu, ja ne toimivat suunnitellusti. 5° ja 10° pidikkeet on tarkistettu vain 3D-mallissa.
 
 | | |
 |---|---|
-| ![HomePuck telakassa seinällä](docs/images/photos/wall-dock.jpg) | ![HomePuck 0 asteen pidikkeessä](docs/images/photos/wall-display.jpg) |
+| ![HomePuck telakassa seinällä](docs/images/photos/wall-dock.jpg) | ![HomePuck 15 asteen pidikkeessä](docs/images/photos/wall-15deg.jpg) |
 
 Tiedostot, tulostusasetukset ja kokoaminen: [seinäkiinnikkeen ohje](docs/wall-mount.md) (englanniksi).
 

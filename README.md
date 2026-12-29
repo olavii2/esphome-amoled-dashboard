@@ -39,11 +39,11 @@ Two printed parts hang the display on an **acoustic slat panel** with 13 mm gaps
 
 ![Holders at four angles and the dock shelf on a slat panel](docs/images/wall/wall-options.png)
 
-The 0° holder and the dock shelf are printed and in use. The tilted holders have only been checked in the 3D model so far.
+The 0° and 15° holders and the dock shelf are printed and work as intended. The 5° and 10° holders have only been checked in the 3D model.
 
 | | |
 |---|---|
-| ![HomePuck in its dock on the wall](docs/images/photos/wall-dock.jpg) | ![HomePuck in the 0 degree holder](docs/images/photos/wall-display.jpg) |
+| ![HomePuck in its dock on the wall](docs/images/photos/wall-dock.jpg) | ![HomePuck in the 15 degree holder](docs/images/photos/wall-15deg.jpg) |
 
 See [Wall mount](docs/wall-mount.md) for the files, print settings and assembly.
 
