@@ -2,6 +2,11 @@
 
 An optional add-on that hangs HomePuck on an acoustic slat panel without screws or glue. A small lock turns behind two slats, and a holder slides on top of it.
 
+| | |
+|---|---|
+| ![HomePuck in its dock on the dock shelf](images/photos/wall-dock.jpg) | ![HomePuck in the 0 degree holder](images/photos/wall-display.jpg) |
+| ![Empty dock shelf on the panel](images/photos/wall-shelf.jpg) | ![Empty 0 degree holder on the panel](images/photos/wall-holder.jpg) |
+
 ![Holders at 0, 5, 10 and 15 degrees and the dock shelf on a slat panel](images/wall/wall-options.png)
 
 ## Choose your parts
@@ -16,6 +21,8 @@ Print **one lock and one holder or shelf**. The lock is the same for all of them
 | `wall_holder_10deg.stl` | The display is clearly below eye level | 48 mm |
 | `wall_holder_15deg.stl` | The display is low on the wall | 51 mm |
 | `wall_dock_shelf.stl` | You want the charging dock on the wall | 60 mm |
+
+> **Test status:** the lock, the 0° holder and the dock shelf are printed and in use. The 5°, 10° and 15° holders use the same lock and the same fit, but they have only been checked in the 3D model so far.
 
 The tilted holders turn the screen up towards you. In every holder the screen and the USB-C port stay free, so you can also charge the display on the wall with a cable.
 
@@ -32,18 +39,30 @@ The wings of the lock go between the slat and the felt. If the felt is glued all
 
 ## Print
 
-All files are already turned the right way, and none of them needs supports.
+All files are already turned the right way. The same settings work for every part:
 
-| File | Walls | Infill | PETG |
-|---|---|---|---|
-| `wall_lock.stl` | 6 | 40 % | 9 g |
-| `wall_holder_0deg.stl` | 3 | 20 % | 25 g |
-| `wall_holder_5deg.stl` | 3 | 20 % | 29 g |
-| `wall_holder_10deg.stl` | 3 | 20 % | 33 g |
-| `wall_holder_15deg.stl` | 3 | 20 % | 37 g |
-| `wall_dock_shelf.stl` | 4 | 25 % | 38 g |
+| Setting | Value |
+|---|---|
+| Printer and nozzle | Bambu Lab H2C, 0.4 mm |
+| Material | PLA Matte. PETG should work too |
+| Layer height | 0.2 mm |
+| Walls | 3, Arachne |
+| Top and bottom layers | 5 and 3 |
+| Infill | 15 %, gyroid |
+| Supports | None |
+| Brim | Auto, 5 mm. The lock stands on a narrow edge, so check that it gets a brim |
+| Plate | Textured PEI. Print each holder together with its lock |
 
-Use PETG, or PLA in a room that stays cool. **Add a 5 mm brim to the lock**, because it stands on a narrow edge.
+| File | Material, about |
+|---|---|
+| `wall_lock.stl` | 6 g |
+| `wall_holder_0deg.stl` | 24 g |
+| `wall_holder_5deg.stl` | 27 g |
+| `wall_holder_10deg.stl` | 30 g |
+| `wall_holder_15deg.stl` | 33 g |
+| `wall_dock_shelf.stl` | 33 g |
+
+Use PETG if the wall gets warm, for example in direct sun.
 
 ## Step 1. Lock
 
@@ -51,6 +70,8 @@ Use PETG, or PLA in a room that stays cool. **Add a 5 mm brim to the lock**, bec
 
 1. Hold the lock with its beveled edge to the left and push it into the gap until the plate is against the slats.
 2. Turn it 90° clockwise until it stops. The beveled edge is now up.
+
+<img src="images/photos/wall-lock.jpg" alt="Lock in place between two slats, beveled edge up" width="410">
 
 Do not force it. If it does not turn, the wings are caught in the felt.
 
